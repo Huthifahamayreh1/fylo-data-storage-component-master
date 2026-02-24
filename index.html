@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
 
   <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
-  
+  <link rel="stylesheet" href="style.css">
   <title>Frontend Mentor | Fylo data storage component</title>
 
   <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
@@ -15,17 +15,36 @@
   </style>
 </head>
 <body>
+  <main class="container">
+    <section class="fylo-box">
+      <img src="./images/logo.svg" alt="Fylo Logo" class="logo">
+      <div class="actions">
+        <div class="icon"><img src="./images/icon-document.svg" alt="Doc"></div>
+        <div class="icon"><img src="./images/icon-folder.svg" alt="Folder"></div>
+        <div class="icon"><img src="./images/icon-upload.svg" alt="Upload"></div>
+      </div>
+    </section>
 
-  You’ve used 815 GB of your storage
+    <section class="storage-box">
+      <p class="storage-text">You’ve used <strong>815 GB</strong> of your storage</p>
+      
+      <div class="progress-container">
+        <div class="progress-bar">
+          <div class="progress-fill">
+            <div class="dot"></div>
+          </div>
+        </div>
+        <div class="range-labels">
+          <span>0 GB</span>
+          <span>1000 GB</span>
+        </div>
+      </div>
 
-  185 GB Left
-  
-  0 GB
-  1000 GB
-  
-  <div class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
-    Coded by <a href="#">Your Name Here</a>.
-  </div>
+      <div class="bubble-left">
+        <span class="number">185</span> <span class="unit">GB Left</span>
+      </div>
+    </section>
+  </main>
+ 
 </body>
 </html>
